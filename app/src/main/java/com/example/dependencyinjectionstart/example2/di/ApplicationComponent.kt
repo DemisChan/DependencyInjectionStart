@@ -9,7 +9,7 @@ import dagger.Provides
 import java.sql.Time
 import javax.inject.Singleton
 
-@Singleton
+@ApplicationScope
 @Component(modules = [DataModule::class, DomainModule::class])
 interface ApplicationComponent {
 
